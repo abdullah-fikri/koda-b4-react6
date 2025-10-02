@@ -1,0 +1,224 @@
+[
+  {
+    "id": 1,
+    "slug": "bootstrapping-codeigniter4-docker",
+    "title": "Bootstrapping Project CodeIgniter4 menggunakan Docker",
+    "author": "Abdullah Fikri",
+    "date": "Okt 2, 2023",
+    "readTime": "4 min read",
+    "description": "Mengembangkan aplikasi CodeIgniter4 lebih mudah dengan menggunakan Docker...",
+    "image": "/img/image copy.png",
+    "content": "# Bootstrapping CodeIgniter4 dengan Docker\n\nPada dasarnya pengembangan aplikasi sudah sangat dipermudah dengan adanya docker, karena setiap tools yang diperlukan sudah di-bundling dalam satu image yang siap digunakan.\n\n## Requirements\n- PHP 8.1 atau lebih baru\n- Ekstensi PHP Wajib: intl, mbstring, json\n- Ekstensi PHP Tambahan: mysqli, curl, gd, simplexml\n\n**Selamat mencoba!**",
+    "textContent": "Pada dasarnya pengembangan aplikasi sudah sangat dipermudah dengan adanya docker, karena setiap tools yang diperlukan sudah di-bundling dalam satu image yang siap digunakan. CodeIgniter 4 (selanjutnya kita sebut CI4) memiliki requirements untuk dapat dijalankan, diantaranya ada: PHP 8.1 atau lebih baru, ekstensi PHP wajib: intl, mbstring, json, ekstensi PHP tambahan: mysqli, curl, gd dan simplexml."
+  },
+
+  {
+    "id": 2,
+    "title": "Inovasi Teknologi AI 2025",
+    "slug": "inovasi-ai-2025",
+    "description": "Perkembangan AI terbaru di tahun 2025 mencakup model bahasa canggih, robotika, dan sistem cerdas...",
+    "author": "techExpert",
+    "date": "Oct 2, 2025",
+    "readTime": "5 min read",
+    "image": "/img/image copy 2.png",
+    "textContent": "Industri AI terus berkembang di 2025 dengan munculnya model bahasa generatif, robotika cerdas, dan sistem prediksi yang semakin akurat. Inovasi ini mendorong otomatisasi di berbagai sektor, termasuk pendidikan, kesehatan, dan industri manufaktur. Para ahli menekankan pentingnya etika dan regulasi untuk memastikan AI berkembang dengan aman dan bermanfaat bagi masyarakat."
+  },
+  {
+    "id": 3,
+    "title": "Tren Energi Terbarukan Global",
+    "slug": "tren-energi-terbarukan",
+    "description": "Perkembangan energi terbarukan di seluruh dunia, dari tenaga surya, angin, hingga inovasi baterai efisien...",
+    "author": "ecoGlobal",
+    "date": "Oct 2, 2025",
+    "readTime": "5 min read",
+    "image": "/img/image copy 3.png",
+    "textContent": "Tahun 2025 menunjukkan percepatan adopsi energi terbarukan secara global. Tenaga surya, angin, dan teknologi penyimpanan energi semakin efisien dan murah. Investasi di sektor ini meningkat pesat, didorong oleh kebutuhan mengurangi emisi karbon dan memenuhi target netralitas karbon. Analisis industri menunjukkan bahwa inovasi dalam baterai dan smart grid menjadi kunci untuk meningkatkan stabilitas dan efisiensi pasokan energi."
+  },
+  {
+    "id": 4,
+    "title": "Transformasi Transportasi Elektrik",
+    "slug": "transportasi-elektrik-2025",
+    "description": "Mobil listrik, kendaraan otonom, dan sistem smart mobility menjadi fokus utama di industri transportasi 2025...",
+    "author": "autoTech",
+    "date": "Oct 2, 2025",
+    "readTime": "5 min read",
+    "image": "/img/image copy 4.png",
+    "textContent": "Transportasi 2025 bergerak ke arah elektrifikasi dan otomatisasi. Mobil listrik dengan jarak tempuh lebih jauh, kendaraan otonom untuk logistik, dan sistem smart traffic berbasis AI mulai diterapkan di kota-kota besar. Strategi jangka pendek menekankan pembangunan infrastruktur pengisian daya, sementara jangka menengah fokus pada ekspansi kendaraan listrik dan integrasi teknologi smart mobility untuk efisiensi transportasi."
+  },
+  {
+    "id": 5,
+    "title": "Perkembangan Startup Fintech 2025",
+    "slug": "startup-fintech-2025",
+    "description": "Startup fintech terus menghadirkan inovasi di pembayaran digital, pinjaman mikro, dan manajemen aset berbasis AI...",
+    "author": "fintechToday",
+    "date": "Oct 2, 2025",
+    "readTime": "4 min read",
+    "image": "/img/image copy 5.png",
+    "textContent": "Startup fintech 2025 menunjukkan pertumbuhan pesat dalam layanan pembayaran digital, pinjaman mikro berbasis AI, dan manajemen aset yang efisien. Inovasi ini mempermudah akses keuangan bagi masyarakat luas, termasuk UMKM. Para ahli menekankan pentingnya keamanan data, edukasi digital, dan integrasi dengan teknologi blockchain untuk memperkuat ekosistem fintech."
+  },
+  {
+    "id": 6,
+    "title": "Inovasi Green Energy 2025: Solusi Ramah Lingkungan",
+    "slug": "green-energy-2025",
+    "description": "Perkembangan energi hijau di 2025 semakin pesat, mulai dari panel surya inovatif hingga sistem penyimpanan energi yang efisien...",
+    "author": "ecoExpert",
+    "date": "Oct 2, 2025",
+    "readTime": "5 min read",
+    "image": "/img/image copy 6.png",
+    "textContent": "Industri energi hijau terus berkembang di tahun 2025 dengan inovasi panel surya fleksibel, turbin angin efisiensi tinggi, dan sistem penyimpanan baterai generasi baru. Adopsi teknologi hijau meningkat karena regulasi lingkungan dan permintaan konsumen yang peduli keberlanjutan. Para ahli menekankan pentingnya kolaborasi antara pemerintah, industri, dan masyarakat untuk mempercepat transisi ke energi hijau. Strategi jangka pendek fokus pada pengembangan teknologi dan pengurangan biaya produksi, sementara jangka menengah menargetkan ekspansi proyek energi terbarukan di kota-kota besar. Industri green energy 2025 menunjukkan potensi besar untuk mendukung keberlanjutan global, mendorong inovasi, dan menciptakan lapangan kerja baru."
+  },
+  {
+    "id": 7,
+    "title": "Startup Fintech 2025: Transformasi Layanan Keuangan Digital",
+    "slug": "startup-fintech-2025",
+    "description": "Startup fintech terus berkembang di 2025, menghadirkan inovasi pembayaran digital, pinjaman mikro, dan manajemen aset berbasis AI...",
+    "author": "fintechToday",
+    "date": "Oct 2, 2025",
+    "readTime": "4 min read",
+    "image": "/img/image copy 7.png",
+    "textContent": "Startup fintech di Indonesia menghadirkan inovasi dalam pembayaran digital, pinjaman mikro, dan manajemen aset berbasis AI, mempercepat inklusi keuangan. Digital wallet dan pembayaran QR semakin meluas, sementara pinjaman mikro berbasis AI memudahkan UMKM mendapatkan modal. Analitik data meningkatkan pengalaman pengguna dan keamanan transaksi. Para analis menekankan pentingnya keamanan data, perlindungan konsumen, dan edukasi digital. Strategi jangka pendek fokus pada akuisisi pengguna, jangka menengah pada ekspansi regional, dan kolaborasi dengan teknologi AI dan blockchain untuk inovasi lebih lanjut."
+  },
+  {
+    "id": 8,
+    "title": "Tren Gaming 2025: Cloud Gaming dan Virtual Reality",
+    "slug": "gaming-2025-cloud-vr",
+    "description": "Industri gaming 2025 didorong oleh cloud gaming, virtual reality (VR), dan integrasi AI untuk pengalaman bermain yang lebih imersif...",
+    "author": "gameInsight",
+    "date": "Oct 2, 2025",
+    "readTime": "5 min read",
+    "image": "/img/image copy 8.png",
+    "textContent": "Gaming di 2025 semakin maju dengan cloud gaming, VR, dan integrasi AI untuk pengalaman bermain yang lebih imersif dan interaktif. Cloud gaming memungkinkan bermain di perangkat low-end tanpa lag, VR memberikan pengalaman realistis, dan AI meningkatkan perilaku NPC serta analitik pemain. Industri gaming berkembang pesat karena permintaan tinggi dan adopsi teknologi baru. Investasi dalam cloud infrastructure dan VR meningkat. Fokus jangka pendek pada pengalaman premium cloud dan VR, jangka menengah pengembangan game berbasis AI, dan integrasi lintas industri untuk pendidikan dan simulasi."
+  },
+  {
+    "id": 9,
+    "title": "Teknologi Transportasi 2025: Mobil Listrik dan Smart Mobility",
+    "slug": "transportasi-2025-listrik-smart",
+    "description": "Industri transportasi 2025 didorong oleh mobil listrik, kendaraan otonom, dan solusi smart mobility untuk kota pintar...",
+    "author": "autoTech",
+    "date": "Oct 2, 2025",
+    "readTime": "5 min read",
+    "image": "/img/image copy 9.png",
+    "textContent": "Transportasi di 2025 semakin canggih dengan hadirnya mobil listrik generasi baru, kendaraan otonom, dan integrasi smart mobility di kota-kota besar. Mobil listrik dengan jarak tempuh lebih dari 500 km, kendaraan otonom untuk transportasi publik, dan sistem smart traffic berbasis AI untuk mengurangi kemacetan. Pertumbuhan didorong oleh regulasi emisi, permintaan konsumen, dan investasi otomotif besar. Strategi jangka pendek fokus pada pengembangan stasiun pengisian dan uji kendaraan otonom, jangka menengah ekspansi kendaraan listrik komersial, dan kolaborasi lintas industri menggabungkan transportasi, energi, dan teknologi digital."
+  },
+  {
+    "id": 10,
+    "title": "Edukasi Digital 2025: Pembelajaran Online dan AI Tutor",
+    "slug": "edukasi-digital-2025",
+    "description": "Edukasi digital semakin berkembang di 2025, dengan pembelajaran online, AI tutor, dan platform interaktif untuk siswa dan guru...",
+    "author": "eduInnovator",
+    "date": "Oct 2, 2025",
+    "readTime": "4 min read",
+    "image": "/img/image copy 10.png",
+    "textContent": "Edukasi digital 2025 menunjukkan tren pembelajaran online yang semakin interaktif, didukung AI tutor dan platform adaptif untuk siswa. Virtual classroom memudahkan kolaborasi jarak jauh, sementara analitik data memantau kemajuan belajar. Pertumbuhan didorong oleh adopsi teknologi tinggi, konten digital, dan akses internet. Para ahli menekankan pelatihan guru, keamanan data siswa, dan metode yang memadukan teknologi dengan interaksi manusia. Strategi jangka pendek optimalkan platform dan AI tutor, jangka menengah integrasi VR/AR, dan kolaborasi lintas sektor menggabungkan pendidikan, teknologi, dan industri untuk kesiapan kerja siswa."
+  },
+  {
+    "id": 11,
+    "title": "Kesehatan Digital 2025: Telemedicine dan AI Diagnostik",
+    "slug": "kesehatan-digital-2025",
+    "description": "Layanan kesehatan digital semakin berkembang, dari telemedicine hingga AI diagnostik yang membantu tenaga medis dan pasien...",
+    "author": "healthTech",
+    "date": "Oct 2, 2025",
+    "readTime": "5 min read",
+    "image": "/img/image copy 11.png",
+    "textContent": "Kesehatan digital di 2025 berkembang pesat dengan telemedicine, aplikasi kesehatan mobile, dan AI diagnostik untuk mendukung tenaga medis. Telemedicine memudahkan konsultasi jarak jauh, sementara AI membantu analisis data pasien dan deteksi penyakit lebih cepat. Pertumbuhan didorong oleh akses internet luas, permintaan layanan efisien, dan regulasi yang mendukung inovasi. Fokus jangka pendek pada implementasi platform, jangka menengah integrasi AI dan wearable devices, serta kolaborasi lintas industri untuk meningkatkan layanan kesehatan masyarakat."
+  },
+  {
+    "id": 12,
+    "title": "Tren Smart Home 2025: Otomatisasi dan Keamanan",
+    "slug": "smart-home-2025",
+    "description": "Rumah pintar semakin populer di 2025, dengan sistem otomatisasi, keamanan digital, dan perangkat IoT yang saling terintegrasi...",
+    "author": "homeTech",
+    "date": "Oct 2, 2025",
+    "readTime": "4 min read",
+    "image": "/img/image copy 12.png",
+    "textContent": "Smart home di 2025 berkembang dengan otomatisasi, keamanan digital, dan integrasi perangkat IoT. Sistem pintar mengontrol pencahayaan, suhu, dan perangkat elektronik, sementara keamanan digital memonitor akses dan aktivitas rumah. Pertumbuhan didorong oleh teknologi IoT, minat konsumen, dan kemudahan integrasi. Para ahli menekankan keamanan data dan interoperabilitas perangkat. Strategi jangka pendek fokus pada otomatisasi rumah dasar, jangka menengah ekspansi perangkat pintar, dan kolaborasi dengan penyedia layanan keamanan dan energi."
+  },
+  {
+    "id": 13,
+    "title": "Agritech 2025: Pertanian Pintar dan Otomatisasi",
+    "slug": "agritech-2025",
+    "description": "Agritech menghadirkan pertanian cerdas dengan sensor IoT, drone, dan otomatisasi untuk meningkatkan efisiensi dan hasil panen...",
+    "author": "agroTech",
+    "date": "Oct 2, 2025",
+    "readTime": "5 min read",
+    "image": "/img/image copy 13.png",
+    "textContent": "Agritech di 2025 memungkinkan pertanian pintar dengan sensor IoT, drone pemantau, dan otomatisasi proses tanam dan panen. Teknologi ini meningkatkan efisiensi, hasil panen, dan keberlanjutan. Pertumbuhan didorong oleh kebutuhan pangan meningkat, teknologi modern, dan dukungan pemerintah. Fokus jangka pendek pada implementasi sensor dan drone, jangka menengah optimasi data pertanian, dan kolaborasi lintas sektor untuk integrasi rantai pasok dan distribusi hasil pertanian."
+  },
+  {
+    "id": 14,
+    "title": "E-Commerce 2025: AI, Logistik, dan Pengalaman Pelanggan",
+    "slug": "ecommerce-2025",
+    "description": "E-commerce terus berkembang dengan AI untuk rekomendasi produk, logistik cepat, dan pengalaman pelanggan yang personal...",
+    "author": "retailTech",
+    "date": "Oct 2, 2025",
+    "readTime": "4 min read",
+    "image": "/img/image copy 14.png",
+    "textContent": "E-commerce di 2025 memanfaatkan AI untuk rekomendasi produk, logistik cepat, dan pengalaman pelanggan personal. AI menganalisis preferensi pelanggan, sementara teknologi logistik memastikan pengiriman efisien. Pertumbuhan didorong oleh adopsi digital tinggi, e-wallet, dan preferensi belanja online. Strategi jangka pendek optimalkan platform, jangka menengah integrasi AI untuk personalisasi, dan kolaborasi lintas industri dengan logistik dan pembayaran digital."
+  },
+  {
+    "id": 15,
+    "title": "Industri Kreatif 2025: Konten Digital dan NFT",
+    "slug": "industri-kreatif-2025",
+    "description": "Industri kreatif semakin maju dengan konten digital, NFT, dan platform distribusi global yang mempermudah kreator...",
+    "author": "creativeHub",
+    "date": "Oct 2, 2025",
+    "readTime": "4 min read",
+    "image": "/img/image copy 15.png",
+    "textContent": "Industri kreatif 2025 berkembang dengan konten digital, NFT, dan distribusi global. Kreator dapat memonetisasi karya dengan NFT, sementara platform digital mempermudah distribusi dan promosi. Pertumbuhan didorong oleh minat konsumen, adopsi teknologi, dan dukungan ekosistem kreatif. Fokus jangka pendek pada pembuatan konten digital, jangka menengah monetisasi karya melalui NFT, dan kolaborasi lintas industri untuk inovasi kreatif dan ekspansi pasar global."
+  },
+  {
+    "id": 16,
+    "title": "Smart City 2025: Integrasi Teknologi dan Infrastruktur",
+    "slug": "smart-city-2025",
+    "description": "Smart city di 2025 memanfaatkan teknologi IoT, big data, dan AI untuk meningkatkan kualitas hidup dan efisiensi kota...",
+    "author": "urbanTech",
+    "date": "Oct 2, 2025",
+    "readTime": "5 min read",
+    "image": "/img/image copy 16.png",
+    "textContent": "Smart city di 2025 memanfaatkan IoT, big data, dan AI untuk meningkatkan kualitas hidup, keamanan, dan efisiensi kota. Sistem transportasi, energi, dan layanan publik saling terintegrasi, mempermudah pengelolaan kota. Pertumbuhan didorong oleh kebutuhan urbanisasi tinggi, teknologi modern, dan regulasi pemerintah. Strategi jangka pendek implementasi sensor dan sistem cerdas, jangka menengah integrasi data kota, dan kolaborasi lintas sektor antara pemerintah, industri, dan masyarakat."
+  },
+  {
+    "id": 17,
+    "title": "Transportasi Udara 2025: Drone dan Mobil Terbang",
+    "slug": "transportasi-udara-2025",
+    "description": "Transportasi udara urban di 2025 berkembang dengan drone pengiriman dan mobil terbang untuk mobilitas cepat di kota-kota besar...",
+    "author": "aeroTech",
+    "date": "Oct 2, 2025",
+    "readTime": "5 min read",
+    "image": "/img/image copy 17.png",
+    "textContent": "Transportasi udara urban di 2025 menggunakan drone untuk pengiriman dan mobil terbang untuk mobilitas cepat. Teknologi ini mengurangi kemacetan jalan, meningkatkan efisiensi logistik, dan mempercepat mobilitas urban. Pertumbuhan didorong oleh inovasi teknologi, regulasi transportasi, dan kebutuhan perkotaan. Fokus jangka pendek implementasi drone dan mobil prototipe, jangka menengah integrasi sistem kontrol lalu lintas udara, dan kolaborasi lintas sektor untuk keselamatan, regulasi, dan infrastruktur."
+  },
+  {
+    "id": 18,
+    "title": "Teknologi Blockchain 2025: Keamanan dan Transparansi Data",
+    "slug": "blockchain-2025",
+    "description": "Blockchain di 2025 semakin digunakan untuk keamanan data, transaksi transparan, dan aplikasi keuangan serta supply chain...",
+    "author": "blockchainExpert",
+    "date": "Oct 2, 2025",
+    "readTime": "4 min read",
+    "image": "/img/image copy 18.png",
+    "textContent": "Teknologi blockchain di 2025 banyak diterapkan untuk keamanan data, transaksi transparan, dan manajemen supply chain. Perusahaan menggunakan blockchain untuk melacak produk, memastikan keaslian, dan meningkatkan efisiensi. Pertumbuhan didorong oleh keamanan digital, permintaan transparansi, dan integrasi dengan teknologi finansial. Fokus jangka pendek implementasi protokol blockchain, jangka menengah integrasi dalam supply chain dan layanan finansial, serta kolaborasi lintas sektor untuk inovasi dan keamanan data."
+  },
+  {
+    "id": 19,
+    "title": "Robotika 2025: Otomatisasi Industri dan Layanan",
+    "slug": "robotika-2025",
+    "description": "Robotika semakin canggih di 2025 dengan otomatisasi industri, robot layanan, dan AI untuk mendukung efisiensi dan produktivitas...",
+    "author": "robotTech",
+    "date": "Oct 2, 2025",
+    "readTime": "5 min read",
+    "image": "/img/image copy 19.png",
+    "textContent": "Robotika di 2025 mendukung otomatisasi industri, robot layanan, dan integrasi AI untuk meningkatkan produktivitas. Robot digunakan di manufaktur, rumah sakit, dan sektor jasa. Pertumbuhan didorong oleh kebutuhan efisiensi, teknologi AI canggih, dan dukungan pemerintah. Strategi jangka pendek implementasi robot di area terbatas, jangka menengah integrasi AI dan robotik cerdas, serta kolaborasi lintas industri untuk optimasi proses dan inovasi layanan."
+  },
+  {
+    "id": 20,
+    "title": "Energi Nuklir Bersih 2025: Solusi untuk Krisis Energi",
+    "slug": "energi-nuklir-2025",
+    "description": "# Energi nuklir bersih di 2025 menjadi alternatif untuk krisis energi, dengan reaktor modular yang aman dan efisien...",
+    "author": "nuclearTech",
+    "date": "Oct 2, 2025",
+    "readTime": "5 min read",
+    "image": "/img/image copy 20.png",
+    "textContent": "Energi nuklir bersih di 2025 menghadirkan solusi untuk krisis energi dengan reaktor modular yang aman dan efisien. Teknologi ini mengurangi emisi karbon, menyediakan pasokan energi stabil, dan mendukung transisi energi. Pertumbuhan didorong oleh kebutuhan energi tinggi, keamanan teknologi, dan regulasi pemerintah. Fokus jangka pendek pada pengembangan reaktor modular, jangka menengah ekspansi fasilitas energi nuklir bersih, dan kolaborasi lintas sektor antara pemerintah, industri, dan lembaga riset."
+  }
+]
